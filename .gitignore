@@ -1,0 +1,5 @@
+config.env
+*.csv
+logs/
+archive/
+*.log
